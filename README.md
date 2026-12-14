@@ -101,7 +101,7 @@ i also host things sometimes!! mostly gtcs because my hangout map is a heavy wip
 
 <img width="300" height="300" alt="Untitled185_20261113170503" src="https://github.com/user-attachments/assets/34a2e49a-35cd-4e0a-8166-c6be377d2031" />
 
-## $\color{#00AC60}{\text{B4 YOU INTERACT...........}}$
+## $\color{#00AC60}{\text{B4 YOU INTERACT/EXTRA STUFF..............}}$
 
 i don't really like freaky jokes so uhhh don't do that pls thanks
 
@@ -109,4 +109,11 @@ i am VERY nerdy about emulation its not FUNNY
 
 i don't really have a dni... i just block people if i don't really like them or they make me uncomfortable or another reason uhh i forgot
 
-DON'T TOUCH UNLESS OOMF!!!!!!!!! also don't copy me ponies 🏴‍☠️🏴‍☠️
+DON'T TOUCH UNLESS OOMF!!!!!!!!! actually i don't REALLY mind unless you're like.
+spamming the boop button on mii. also don't copy me ponies 🏴‍☠️🏴‍☠️
+
+uh i get REALLY nervous when im up on stage in a gee tee cee and theres a lot of people....... EHHHH 😹😹😹😹😹
+
+ok no seriously i get lowkey kinda scared ANYWAY
+
+if yiu don't color my tree you're on ghe naughty list/JJJJJJJ
