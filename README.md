@@ -86,7 +86,8 @@ https://www.youtube.com/@Victini-Z
 https://victiniz.straw.page
 </details>
 
-<img width="300" height="300" alt="Untitled185_20261113170550" src="https://github.com/user-attachments/assets/0105b07f-5d83-4356-8b0d-b10870f79683" />
+<img width="300" height="300" alt="Untitled185_20261218165918" src="https://github.com/user-attachments/assets/6738519f-6d3a-4cfe-86df-ee74e18c35d0" />
+
 
 ## *OTHER STUFF!!!!!!*
 
@@ -96,7 +97,8 @@ im also VERY open to interacting...... ooooo you wanna int w mii SOOOOO bad..../
 
 i also host things sometimes!! mostly gtcs because my hangout map is a heavy wip.......
 
-<img width="300" height="300" alt="Untitled185_20261113170503" src="https://github.com/user-attachments/assets/34a2e49a-35cd-4e0a-8166-c6be377d2031" />
+<img width="300" height="300" alt="Untitled185_20261218165602" src="https://github.com/user-attachments/assets/bb721e02-5a36-4d22-b0e5-3be3e32be6a6" />
+
 
 ## $\color{#00AC60}{\text{B4 YOU INTERACT/EXTRA STUFF..............}}$
 
