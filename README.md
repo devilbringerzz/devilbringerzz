@@ -1,17 +1,17 @@
-<img width="1515" height="745" alt="Untitled190_20261121105231" src="https://github.com/user-attachments/assets/3d8f5253-295e-4b13-b245-015348e0233d" />
+<img width="500" height="300" alt="fd9e5a1d7e40076777f9b28e6555c809" src="https://github.com/user-attachments/assets/c47db719-51f2-445a-9bc9-535194462ab0" />
 
-reworking repo into chrom..... actually nevermind i just wanted an excuse to USE****???? this image
 
-$\color{#08009c}{\text{me? gongaga}}$
+why is jack frost eyeing me suspiciously
 
-<img width="300" height="300" alt="Untitled185_20261113130355" src="https://github.com/user-attachments/assets/67af2817-4840-4a22-ab47-20e10bb03ad0" />
+$\color{#08009c}{\text{hi my name is zack and i like nero devil may cry}}$
 
-$\color{#08009c}{\text{YOOOOOOO!!!!!!!! IM VICTINIZ!!!!! I FINALLY FIGURED OUT HOW TO MAKE ONE}}$
-$\color{#08009c}{\text{OF THOSE FANCY REPOS!!!!!!}}$
+<img width="300" height="300" alt="Untitled185_20261218165700" src="https://github.com/user-attachments/assets/7e3512af-8be9-4794-ac90-af38d2b19afa" />
+
 
 $\color{#08009c}{\text{i made this for the pixel pony game uhhh anyway info about that here}}$
 
-<img width="300" height="300" alt="Untitled185_20261113165938" src="https://github.com/user-attachments/assets/35c0faf9-f230-45d3-858e-58c196a97291" />
+<img width="300" height="300" alt="Untitled185_20261218165738" src="https://github.com/user-attachments/assets/318342e2-95a5-435a-b452-6820c71f329c" />
+
 
 <details>
     <summary>pony game info thing</summary>
@@ -25,9 +25,6 @@ so uhhh here are my skins i usually play as (most played > least played)
 
 dimitri alexandre blaiddyd. sign my atabook NOW!!!!!!! (https://victinmiiz.atabook.org/ cough)
 
-<img width="480" height="370" alt="pony-town-hatsune wesker- _ dnk , int 👀-stand-name-padded-5x" src="https://github.com/user-attachments/assets/e7bf83c1-25ca-4fc7-b747-a13ba4b2762d" />
-
-based off this drawing i made → <img width="200" height="200" alt="Untitled195_20261127162820" src="https://github.com/user-attachments/assets/cf491fde-386a-4d34-b626-cc3fd33c8b21" />
 
 <img width="215" height="280" alt="pony-town-Alcremie _ Pokémon-applause2-padded-5x" src="https://github.com/user-attachments/assets/67a0c79e-2d60-4df6-aa7f-512f5a731e59" />
 
