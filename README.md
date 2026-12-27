@@ -1,7 +1,9 @@
-<img width="500" height="300" alt="fd9e5a1d7e40076777f9b28e6555c809" src="https://github.com/user-attachments/assets/c47db719-51f2-445a-9bc9-535194462ab0" />
+<img width="699" height="547" alt="Tumblr_l_640794345459433" src="https://github.com/user-attachments/assets/ca45efa7-bba6-47a9-a1b0-f862c434635f" />
+
+edgeypoo
 
 
-why is jack frost eyeing me suspiciously
+
 
 $\color{#08009c}{\text{hi my name is zack and i like nero devil may cry}}$
 
